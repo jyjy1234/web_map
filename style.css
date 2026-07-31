@@ -1,0 +1,154 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #1a1a2e;
+  background: #f0f4f8;
+}
+
+.header {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d6a9f 100%);
+  color: #fff;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.header .subtitle {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.92;
+  max-width: 720px;
+}
+
+#map {
+  width: 100%;
+  height: calc(100vh - 110px);
+  min-height: 400px;
+}
+
+.emoji-marker {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  line-height: 1;
+  text-align: center;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.emoji-marker:hover {
+  transform: scale(1.15);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  min-width: 220px;
+}
+
+.popup {
+  padding: 0.75rem 0.5rem;
+}
+
+.popup-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e3a5f;
+  margin-bottom: 0.35rem;
+}
+
+.popup-category {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: #2d6a9f;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.popup-intro {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.popup-address {
+  font-size: 0.8rem;
+  color: #666;
+  line-height: 1.4;
+  padding-top: 0.4rem;
+  border-top: 1px solid #eee;
+}
+
+.popup-address::before {
+  content: "📍 ";
+}
+
+.legend {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+  max-width: 180px;
+}
+
+.legend h2 {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1e3a5f;
+  margin-bottom: 0.4rem;
+}
+
+.legend ul {
+  list-style: none;
+}
+
+.legend li {
+  font-size: 0.78rem;
+  padding: 0.15rem 0;
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .header .subtitle {
+    font-size: 0.82rem;
+  }
+
+  #map {
+    height: calc(100vh - 130px);
+  }
+
+  .legend {
+    bottom: 0.75rem;
+    right: 0.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+}
